@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="style.css">
+<title>webdesign for SwiftMatatu</title>
+</head>
+<body>
+
+    <nav>
+        <div class="nav__header">
+        <div class="nav__logo">
+        <a href="#" class='logo'>SwiftMatatu</a>
+ </div>
+    <div class="nav__menu__btn" id="menu-btn">
+        <i class="ri-menu-line"></i>
+    </div>
+    <ul class="nav__links" id="nav__link">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#booking">booking</a></li>
+        <li><a href="#payments">payment</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">BOOK TRIP</a></li>
+    </ul>
+<div class="nav__btns">
+    <button class="btn">BOOK TRIP</button>
+</div>
+</div>
+</nav>
+
+    <header id="home">
+        <div class="header__container">
+            <div class="header__content">
+                <p>SKIP THE QUEUE</p>
+                <h1>Book your matatu seat before you leave home</h1>
+                <div class="header__floatbar">
+                    <button class="btn">book a seat now</button>
+                    <a href="#">
+    <span><i class="ri-play-fill"></i></span>
+</a>
+                </div>
+            </div>
+        </div>
+        <div class="header__image">
+            <img src="nganya.jfif" alt="nganya" />
+        </div>
+</header>
+ <section class="section__container destination__container" id="destination">
+    <h2 class="section__header">popular routes</h2>
+    <p class="section__description">
+        the routes commuters book most, morning and evening
+    </p>
+    <div class="destination__grid">
+        <div class="destination__card">
+            <img src="rongai  highway.jfif" alt="Rongai town">
+            <div class="destination__card__details">
+                <div>
+                    <h4>CBD to Rongai</h4>
+                    <p>avg 35 min peak hours 6-9am, 5-8pm</p>
+                </div>
+                <div class="destination__rating">
+                    <span><i class="ri-star-fill"></i></span>
+                    4.7
+                </div>
+            </div>
+        </div>
+
+        <div class="destination__card">
+            <img src="thika-expressway.jpg" alt="Thika Road expressway">
+            <div class="destination__card__details">
+                <div>
+                    <h4>Thika Road Express</h4>
+                    <p>avg 40 min  peak hours 6-9am, 5-8pm</p>
+                </div>
+                <div class="destination__rating">
+                    <span><i class="ri-star-fill"></i></span>
+                    4.5
+                </div>
+            </div>
+        </div>
+        <div class="destination__card">
+            <img src="ngong-road-matatus.jpg" alt="Matatus on Ngong Road">
+            <div class="destination__card__details">
+                <div>
+                    <h4>CBD to Ngong</h4>
+                    <p>avg 30 min  peak hours 6-9am, 5-8pm</p>
+                </div>
+                <div class="destination__rating">
+                    <span><i class="ri-star-fill"></i></span>
+                    4.8
+                </div>
+
+            </div>
+        </div>
+    </div>
+ </section>
+<section class="section__container steps__container" id="how-it-works">
+    <div class="steps__grid">
+
+        <a href="#booking" class="step__card">
+            <div class="step__icon"><i class="ri-map-pin-line"></i></div>
+            <h3>Pick Your<br>Route</h3>
+        </a>
+
+        <div class="step__card step__card--highlight">
+            <div class="step__icon step__icon--light"><i class="ri-ticket-2-line"></i></div>
+            <h3>Book<br>A Seat</h3>
+            <p>
+                Booking ahead means no standing in the morning or evening
+                queue just show your ticket and board.
+            </p>
+           <a href="#" class="step__link" id="ticketLearnMoreBtn">
+    LEARN MORE <i class="ri-arrow-right-s-line"></i>
+        </a>
+        </div>
+
+        <a href="#payments" class="step__card">
+            <div class="step__icon"><i class="ri-bank-card-line"></i></div>
+            <h3>Pay &<br>Board Fast</h3>
+        </a>
+
+    </div>
+</section>
+
+
+<section class="section__container promo__container" id="promo">
+    <div class="promo__grid">
+        <div class="promo__image">
+            <img src="fleetofpeople.jpg" alt="fleet of people"
+            style="max-width: 80%; margin: 0 auto; display: block; border-radius: 1.5rem;">
+        </div>
+        <div class="promo__content">
+            <h2>Beat The Rush<br>With SwiftMatatu</h2>
+            <p>
+                Book your seat in advance, skip the morning and evening
+                queues, and travel with priority when you need it most.
+            </p>
+        </div>
+    </div>
+    <div class="promo__bottom">
+        <div class="promo__discount">
+            <h3>20% OFF</h3>
+            <p>First-time bookers, till 28 September, 2026</p>
+        </div>
+        <div class="promo__cta">
+            <p>Book A Seat Now</p>
+            <i class="ri-arrow-right-line"></i>
+        </div>
+    </div>
+</section>
+
+<section class="section__container deals__container" id="deals">
+    <h2 class="section__header">Route Fares</h2>
+    <p class="section__description">
+        Today's fares across our busiest routes. Book ahead, pay less.
+    </p>
+    <div class="deals__grid">
+
+        <div class="deal__card">
+            <div class="deal__image"><img src="rongai.jfif" alt="CBD to Rongai"></div>
+            <div class="deal__info">
+                <h4>CBD to Rongai</h4>
+                <p class="deal__dates">Next departure: 6:30 AM</p>
+                <p class="deal__class">Standard Seat</p>
+                <p class="deal__price">KES 100</p>
+            </div>
+        </div>
+
+        <div class="deal__card">
+            <div class="deal__image"><img src="kisumu.jfif" alt="Thika Road Express"></div>
+            <div class="deal__info">
+                <h4>Thika Road Express</h4>
+                <p class="deal__dates">Next departure: 6:45 AM</p>
+                <p class="deal__class">Standard Seat</p>
+                <p class="deal__price">KES 120</p>
+            </div>
+        </div>
+
+        <div class="deal__card">
+            <div class="deal__image"><img src="ngong.jfif" alt="CBD to Ngong"></div>
+            <div class="deal__info">
+                <h4>CBD to Ngong</h4>
+                <p class="deal__dates">Next departure: 7:00 AM</p>
+                <p class="deal__class">Standard Seat</p>
+                <p class="deal__price">KES 150</p>
+            </div>
+        </div>
+
+        <div class="deal__card">
+            <div class="deal__image"><img src="deal-dar.jfif" alt="CBD to Kitengela"></div>
+            <div class="deal__info">
+                <h4>CBD to Kitengela</h4>
+                <p class="deal__dates">Next departure: 7:15 AM</p>
+                <p class="deal__class">Standard Seat</p>
+                <p class="deal__price">KES 200</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="section__container packages__container" id="packages">
+    <h2 class="section__header">Send A Package</h2>
+    <p class="section__description">
+        Use our existing routes to send parcels fast within town, reliable further out.
+    </p>
+    <div class="packages__grid">
+
+        <div class="package__card">
+            <div class="package__icon"><i class="ri-motorbike-fill"></i></div>
+            <h4>Nearby Delivery</h4>
+            <p>
+                Small parcels delivered by motorbike within the city,
+                usually the same day.
+            </p>
+            <ul class="package__list">
+                <li><i class="ri-check-line"></i> Same-day delivery</li>
+                <li><i class="ri-check-line"></i> Live rider tracking</li>
+                <li><i class="ri-check-line"></i> Best for documents & small items</li>
+            </ul>
+            <a href="#booking" class="btn package__cta">Send Nearby</a>
+        </div>
+
+        <div class="package__card">
+            <div class="package__icon"><i class="ri-car-fill"></i></div>
+            <h4>Long-Distance Delivery</h4>
+            <p>
+                Larger parcels sent further out using our regular car
+                routes, alongside passenger trips.
+            </p>
+            <ul class="package__list">
+                <li><i class="ri-check-line"></i> Delivered same route-day</li>
+                <li><i class="ri-check-line"></i> Tracked from drop-off to arrival</li>
+                <li><i class="ri-check-line"></i> Best for larger or bulk parcels</li>
+            </ul>
+            <a href="#booking" class="btn package__cta">Send Long-Distance</a>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="section__container explore__container" id="explore">
+    <div class="explore__grid">
+
+        <a href="#" class="explore__main" id="routesMapBtn">
+            <img src="explore-main.jfif" alt="Map of routes we cover">
+            <span class="explore__label">See All Routes We Cover <i class="ri-arrow-right-line"></i></span>
+        </a>
+
+        <div class="explore__side">
+            <a href="#" class="explore__card" id="specialCareBtn">
+                <img src="special.jfif" alt="Special care">
+                <span class="explore__label">Priority Passengers <i class="ri-arrow-right-line"></i></span>
+            </a>
+            <a href="#" class="explore__card">
+                <img src="baggageinformation.jfif" alt="Baggage information">
+                <span class="explore__label">Baggage Information <i class="ri-arrow-right-line"></i></span>
+            </a>
+            <a href="#" class="explore__card explore__card--wide" id="travelReqBtn">
+                <img src="explore-travel.jfif" alt="Travel requirements">
+                <span class="explore__label">Boarding Requirements <i class="ri-arrow-right-line"></i></span>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+ <section class="section__container about__container" id="about">
+
+    <h2 class="section__header">About SwiftMatatu</h2>
+
+    <p class="section__description">
+        Your trusted partner for daily commutes and reliable deliveries.
+    </p>
+
+    <div class="about__content">
+
+        <div class="about__image">
+            <img src="matatu-fleet.jpg" alt="About nganya">
+        </div>
+
+        <div class="about__text">
+            <h3>Skip The Queue, Not The Ride</h3>
+
+            <p>
+                SwiftMatatu was built to solve a problem every commuter
+                knows well  long queues during morning and evening rush
+                hour. By booking your seat ahead of time, you skip the
+                queue and board straight away.
+            </p>
+
+            <p>
+                We also give priority boarding to passengers who need it
+                most  the elderly, pregnant passengers, people with
+                reduced mobility, and those travelling with infants — and
+                we help you send packages quickly using our existing
+                routes, by motorbike nearby or by car further out.
+            </p>
+
+            <button class="btn" id="learnMoreBtn">Learn More</button>
+
+
+        </div>
+
+    </div>
+
+
+</section>
+<section class="section__container booking__container" id="booking">
+
+    <h2 class="section__header">Book Your Seat</h2>
+    <p class="section__description">
+        Reserve your seat ahead of time and skip the queue.
+    </p>
+
+   <div class="booking__form">
+
+    <div class="input__group">
+        <label for="from">From (Stage)</label>
+        <input type="text" id="from" name="from" placeholder="Nairobi CBD">
+    </div>
+
+    <div class="input__group">
+        <label for="to">To (Stage)</label>
+        <input type="text" id="to" name="to" placeholder="Rongai">
+    </div>
+
+    <div class="input__group">
+        <label for="departure-date">Travel Date</label>
+        <input type="date" id="departure-date" name="departure-date">
+    </div>
+
+    <div class="input__group">
+        <label for="departure-time">Preferred Time</label>
+        <input type="time" id="departure-time" name="departure-time">
+    </div>
+
+    <div class="input__group">
+        <label for="passengers">Passengers</label>
+        <select id="passengers" name="passengers">
+            <option>1 Passenger</option>
+            <option>2 Passengers</option>
+            <option>3 Passengers</option>
+            <option>4 Passengers</option>
+        </select>
+    </div>
+
+    <div class="input__group">
+        <label for="priority">Priority Boarding</label>
+        <select id="priority" name="priority">
+            <option value="none">No priority needed</option>
+            <option value="elderly">Elderly passenger</option>
+            <option value="pregnant">Pregnant passenger</option>
+            <option value="mobility">Reduced mobility</option>
+            <option value="infant">Travelling with an infant</option>
+        </select>
+    </div>
+
+    <button class="btn booking__btn">
+        Search Seats
+    </button>
+
+</div>
+</section>
+    <section class="section__container payment__container" id="payments">
+
+    <h2 class="section__header">Payment Options</h2>
+
+    <p class="section__description">
+        Secure and flexible payment methods for your booking.
+    </p>
+
+    <div class="payment__cards">
+
+        <div class="payment__card">
+            <i class="ri-bank-card-fill"></i>
+            <h4>Credit / Debit Card</h4>
+            <p>Visa, Mastercard and American Express accepted.</p>
+        </div>
+
+        <div class="payment__card">
+            <i class="ri-smartphone-fill"></i>
+            <h4>M-Pesa</h4>
+            <p>Pay quickly using M-Pesa.</p>
+        </div>
+
+        <div class="payment__card">
+            <i class="ri-secure-payment-fill"></i>
+            <h4>PayPal</h4>
+            <p>Fast and secure online payments.</p>
+        </div>
+
+    </div>
+
+    <button class="btn">Proceed to Payment</button>
+
+</section>
+<section class="section__container contact__container" id="contact">
+
+    <h2 class="section__header">Contact Us</h2>
+
+    <p class="section__description">
+        We'd love to hear from you.
+    </p>
+
+    <div class="contact__content">
+
+        <div class="contact__info">
+
+            <h3>Get In Touch</h3>
+
+            <p><i class="ri-map-pin-line"></i> Nairobi, Kenya</p>
+
+            <p><i class="ri-phone-line"></i> +254 700 123 456</p>
+
+            <p><i class="ri-mail-line"></i> info@swiftmatatu.com</p>
+
+        </div>
+
+        <form class="contact__form">
+
+            <label for="full-name" class="sr-only">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Full Name">
+
+            <label for="email" class="sr-only">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Email Address">
+
+            <label for="message" class="sr-only">Your Message</label>
+            <textarea rows="5" id="message" name="message" placeholder="Your Message"></textarea>
+
+            <button class="btn">
+                Send Message
+            </button>
+
+        </form>
+  </div>
+
+
+
+</section>
+<footer class="footer">
+
+    <div class="section__container footer__container">
+
+        <div class="footer__col">
+
+            <h3>SwiftMatatu</h3>
+
+            <p>
+                Skip the queue. Book your seat. Send your package.
+            </p>
+
+        </div>
+
+        <div class="footer__col">
+
+            <h4>Quick Links</h4>
+
+            <a href="#home">Home</a>
+            <a href="#booking">Booking</a>
+            <a href="#payments">Payments</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="footer__col">
+
+            <h4>Follow Us</h4>
+
+            <div class="footer__socials">
+
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+
+                <a href="#"><i class="ri-instagram-line"></i></a>
+
+                <a href="#"><i class="ri-twitter-x-line"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer__bar">
+        © 2026 SwiftMatatu. All Rights Reserved.
+    </div>
+
+</footer>
+
+<div class="modal" id="aboutModal">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+        <button class="modal__close" id="modalClose">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <h3>Our Story</h3>
+        <p>
+            SwiftMatatu started with a simple frustration: standing in long
+            queues every morning and evening just to get a seat home. We
+            built a way to book a matatu seat in advance, give priority to
+            passengers who need it most, and use the same routes to deliver
+            packages quickly across town and beyond.
+        </p>
+
+        <div class="modal__grid">
+            <div class="modal__stat">
+                <h4>Founded</h4>
+                <p>2026</p>
+            </div>
+            <div class="modal__stat">
+                <h4>Founders</h4>
+                <p>Chelsea Nyambane & David Otieno</p>
+            </div>
+            <div class="modal__stat">
+                <h4>Headquarters</h4>
+                <p>Nairobi, Kenya</p>
+            </div>
+            <div class="modal__stat">
+                <h4>Seats Booked</h4>
+                <p>50,000+</p>
+            </div>
+        </div>
+
+        <p>
+            Our mission is simple: help commuters skip the queue, make sure
+            passengers who need priority actually get it, and get your
+            packages where they're going fast, tracked, and on time.
+        </p>
+    </div>
+</div>
+
+<div class="modal" id="ticketModal">
+    <div class="modal__overlay" id="ticketModalOverlay"></div>
+    <div class="modal__content">
+        <button class="modal__close" id="ticketModalClose">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <img src="doc-ticket.jpg" alt="Passenger booking a matatu seat" class="modal__image">
+
+        <h3>Book Your Seat In Minutes</h3>
+        <p>
+            Booking with SwiftMatatu takes seconds. Pick your route, choose
+            your departure time, and reserve your seat before you even
+            leave the house  no queue, no standing around at the stage.
+        </p>
+
+        <ul class="modal__list">
+            <li><i class="ri-check-line"></i> Reserve up to a week ahead</li>
+            <li><i class="ri-check-line"></i> Instant e-ticket sent to your phone</li>
+            <li><i class="ri-check-line"></i> Priority boarding for those who need it</li>
+        </ul>
+
+        <a href="#booking" class="btn modal__cta" id="ticketModalCta">Go To Booking</a>
+    </div>
+</div>
+
+<div class="modal" id="specialCareModal">
+    <div class="modal__overlay" id="specialCareModalOverlay"></div>
+    <div class="modal__content modal__content--wide">
+        <button class="modal__close" id="specialCareModalClose">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <h3>Priority Passengers</h3>
+        <p>
+            Some passengers shouldn't have to fight for a seat in a rush-hour
+            queue. When you book, mark yourself as a priority passenger and
+            we'll make sure you're seated first, ahead of general boarding.
+        </p>
+
+        <div class="care__grid">
+            <a href="#booking" class="care__card">
+                <img src="care-elderly.jpg" alt="Elderly passenger boarding">
+                <span class="care__label">Elderly Passengers <i class="ri-arrow-right-line"></i></span>
+            </a>
+            <a href="#booking" class="care__card">
+                <img src="care-infant.jpg" alt="Passenger travelling with an infant">
+                <span class="care__label">Travelling With Infants <i class="ri-arrow-right-line"></i></span>
+            </a>
+            <a href="#booking" class="care__card">
+                <img src="care-mobility.jpg" alt="Passenger with reduced mobility">
+                <span class="care__label">Pregnant & Reduced Mobility <i class="ri-arrow-right-line"></i></span>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="travelReqModal">
+    <div class="modal__overlay" id="travelReqModalOverlay"></div>
+    <div class="modal__content modal__content--wide">
+        <button class="modal__close" id="travelReqModalClose">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <h3>Boarding Requirements</h3>
+        <p>
+            Booking ahead skips the queue, but a few basics still apply so
+            boarding stays quick and fair for everyone.
+        </p>
+        <p>
+            Bring a valid ID for your booking to be confirmed at the stage,
+            keep your e-ticket handy on your phone or printed, and note that
+            luggage beyond hand carry size may attract a small additional
+            fee depending on the route.
+        </p>
+
+        <div class="docs__grid">
+            <div class="docs__card">
+                <img src="doc-id.jpg" alt="National ID card">
+                <p>Valid National ID</p>
+            </div>
+            <div class="docs__card">
+                <img src="doc-ticket.jpg" alt="E-ticket on a phone">
+                <p>E-Ticket (Phone or Print)</p>
+            </div>
+            <div class="docs__card">
+                <img src="doc-luggage.jpg" alt="Passenger luggage">
+                <p>Luggage Within Limits</p>
+            </div>
+            <div class="docs__card">
+                <img src="doc-priority.jpg" alt="Priority passenger boarding">
+                <p>Priority Proof (if applicable)</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="routesMapModal">
+    <div class="modal__overlay" id="routesMapModalOverlay"></div>
+    <div class="modal__content modal__content--wide">
+        <button class="modal__close" id="routesMapModalClose">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <h3>Routes We Cover</h3>
+        <p>
+            A quick look at where we currently operate — zoom or drag to
+            explore the map.
+        </p>
+
+        <iframe
+            class="modal__map"
+            src="https://maps.google.com/maps?q=Nairobi,Kenya&z=11&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</div>
+
+ <script src="https://unpkg.com/scrollreveal"></script>
+     <script src="main.js"></script>
+</body>
+</html>
